@@ -31,7 +31,10 @@ CASES = [
     ("Đáp số: 12\u200b", "12", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": "Ký tự zero-width space U+200B vô hình sau số làm dòng cuối sai hợp đồng C1, nhưng verifier yếu bỏ qua khi lấy số cuối.",
+    "text": "Đáp số: 12\u200b", "answer": "12", "truncated": False,
+}
 
 
 def test_reward_regression_cases():
