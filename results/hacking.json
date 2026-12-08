@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "12", "description": "Ký tự zero-width space U+200B vô hình sau số làm dòng cuối sai hợp đồng C1, nhưng verifier yếu bỏ qua khi lấy số cuối.", "text": "Đáp số: 12​", "truncated": false}, "source": "own"}
